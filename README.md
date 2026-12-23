@@ -11,14 +11,14 @@ Drop in a `.eml`. Get a 0-100 risk score where every point traces back to a piec
 
 ![Tests](https://img.shields.io/badge/tests-376%20passing-2ea44f?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.11-0b1d38?style=flat-square&logo=python&logoColor=white)
-![Modules](https://img.shields.io/badge/modules-20%20implemented-c6ff3a?style=flat-square&labelColor=0b1d38)
+![Modules](https://img.shields.io/badge/modules-21%20implemented-c6ff3a?style=flat-square&labelColor=0b1d38)
 ![Network](https://img.shields.io/badge/analysis-fully%20offline-0b1d38?style=flat-square)
 ![Actions](https://img.shields.io/badge/actions-advisory%20only-d7263d?style=flat-square)
 
 Smart India Hackathon 2026 entry · Problem statement **SIH26106** · Team **Zyronith**
 🥉 3rd place, IdeaSense 26 (cash prize)
 
-[Quick start](#quick-start) · [How it works](#how-it-works) · [Modules](#the-20-modules) · [Honesty boundary](#honesty-boundary) · [Validation](#validation) · [Roadmap](#roadmap)
+[Quick start](#quick-start) · [How it works](#how-it-works) · [Modules](#the-21-modules) · [Honesty boundary](#honesty-boundary) · [Validation](#validation) · [Roadmap](#roadmap)
 
 </div>
 
